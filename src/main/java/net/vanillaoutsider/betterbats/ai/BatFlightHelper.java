@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 // Verified against: Level.java (26.1.2), Bat.java (26.1.2), Heightmap.java (26.1.2)
 package net.vanillaoutsider.betterbats.ai;
 import net.minecraft.core.BlockPos;
