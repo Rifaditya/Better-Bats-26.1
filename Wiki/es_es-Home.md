@@ -44,4 +44,4 @@ Bienvenido a la documentación oficial de **Better Bats**, un mod integral para 
 
 ## 📜 Derechos de Autor y Licencia
 
-Better Bats es software de código abierto desarrollado por **Dasik (Rifaditya)** bajo la licencia **GNU General Public License v3.0 (GPL-3.0-or-later)**.
+Better Bats es desarrollado por **Dasik (Rifaditya)** bajo la licencia **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.

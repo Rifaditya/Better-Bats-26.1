@@ -44,4 +44,4 @@
 
 ## 📜 著作権とライセンス
 
-Better Bats はオープンソースソフトウェアであり、**Dasik (Rifaditya)** によって開発され、**GNU General Public License v3.0 (GPL-3.0-or-later)** の下で公開されています。
+Better Bats は **Dasik (Rifaditya)** によって開発され、**[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)** の下で公開されています。

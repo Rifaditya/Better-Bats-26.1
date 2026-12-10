@@ -44,4 +44,4 @@
 
 ## 📜 署名與開源協議
 
-Better Bats 是一款開源模組，由 **Dasik (Rifaditya)** 架構並開發，基於 **GNU 通用公共許可證 v3.0 (GPL-3.0-or-later)** 授權。
+Better Bats 由 **Dasik (Rifaditya)** 架構並開發，基於 **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)** 協議授權。

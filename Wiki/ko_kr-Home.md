@@ -44,4 +44,4 @@
 
 ## 📜 저작권 및 라이선스
 
-Better Bats는 오픈소스 소프트웨어로 **Dasik (Rifaditya)**에 의해 개발되었으며 **GNU General Public License v3.0 (GPL-3.0-or-later)** 하에 배포됩니다.
+Better Bats는 **Dasik (Rifaditya)**가 개발하였으며 **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)** 하에 배포됩니다.

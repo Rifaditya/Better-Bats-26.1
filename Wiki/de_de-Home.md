@@ -44,4 +44,4 @@ Willkommen in der offiziellen Wiki-Dokumentation für **Better Bats**, einer umf
 
 ## 📜 Urheberrecht & Lizenz
 
-Better Bats ist Open-Source-Software, entwickelt von **Dasik (Rifaditya)** und lizenziert unter der **GNU General Public License v3.0 (GPL-3.0-or-later)**.
+Better Bats wurde von **Dasik (Rifaditya)** entwickelt und steht unter der **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.

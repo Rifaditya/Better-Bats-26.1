@@ -44,4 +44,4 @@ Bienvenue sur la documentation officielle de **Better Bats**, un mod Fabric pour
 
 ## 📜 Droits d'Auteur et Licence
 
-Better Bats est un logiciel libre développé par **Dasik (Rifaditya)** sous licence **GNU General Public License v3.0 (GPL-3.0-or-later)**.
+Better Bats est développé par **Dasik (Rifaditya)** sous licence **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.

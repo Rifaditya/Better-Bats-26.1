@@ -44,4 +44,4 @@ Selamat datang di dokumentasi resmi **Better Bats**, mod Fabric untuk Minecraft 
 
 ## 📜 Hak Cipta & Lisensi
 
-Better Bats adalah perangkat lunak sumber terbuka yang dirancang dan dikembangkan oleh **Dasik (Rifaditya)** di bawah lisensi **GNU General Public License v3.0 (GPL-3.0-or-later)**.
+Better Bats dirancang dan dikembangkan oleh **Dasik (Rifaditya)** di bawah lisensi **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.

@@ -44,4 +44,4 @@
 
 ## 📜 Авторские права и лицензия
 
-Better Bats — это проект с открытым исходным кодом, созданный **Dasik (Rifaditya)** под лицензией **GNU General Public License v3.0 (GPL-3.0-or-later)**.
+Better Bats — проект **Dasik (Rifaditya)**, распространяемый под лицензией **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.
