@@ -42,6 +42,6 @@
 
 ---
 
-## 📜 署名与开源协议
+## 📜 署名与授权协议
 
 Better Bats 由 **Dasik (Rifaditya)** 架构并开发，基于 **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)** 协议授权。
