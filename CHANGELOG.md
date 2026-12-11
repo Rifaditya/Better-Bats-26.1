@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.43-26.1.2] - 2026-12-11
+
+### Fixed
+- **Config Validation & GameRule Bounds (`BL-BB-013`)**: Added `BetterBatsConfig.validate()` to clamp `batGuanoThreshold` to `>= 1` on load, and added explicit `.range(Integer.MIN_VALUE, Integer.MAX_VALUE)` on `BAT_SWARM_SIZE` and `.range(1, Integer.MAX_VALUE)` on `BAT_GUANO_THRESHOLD`.
+- **Modern Damage API**: Migrated `BatDiveBombGoal` from deprecated `LivingEntity.hurt(...)` to `ServerLevel`-guarded `hurtServer(...)` for zero deprecation warnings on 26.1.2.
+- **Build Hygiene**: Removed unused cross-anchor `jade:26.2.8+fabric` dependency from `build.gradle`.
+
+### Added
+- **Config & Reload Tests**: Added `@TempDir` disk-load, guano-threshold clamping, and static `executeReload` order tests to `BetterBatsConfigTest`.
+
 ## [1.1.42-26.1.2] - 2026-12-11
 
 ### Fixed

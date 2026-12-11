@@ -33,6 +33,11 @@ public class BetterBatsConfig {
                 "/better-bats.json",
                 logger
         );
+        INSTANCE.validate();
+    }
+
+    public void validate() {
+        batGuanoThreshold = Math.max(batGuanoThreshold, 1);
     }
 
     public static synchronized void save() {

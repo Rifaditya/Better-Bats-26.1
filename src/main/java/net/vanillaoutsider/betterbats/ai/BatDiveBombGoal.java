@@ -1,6 +1,7 @@
 // Verified against: Silverfish.java (26.1.2)
 package net.vanillaoutsider.betterbats.ai;
 
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.ambient.Bat;
 import net.minecraft.world.entity.monster.Silverfish;
@@ -85,7 +86,9 @@ public class BatDiveBombGoal extends Goal {
                 if (net.vanillaoutsider.betterbats.util.BatDebugHelper.isDebug(this.bat.level())) {
                     LOGGER.info("[BetterBats:BatDiveBombGoal] [Bat#{}] Strike executed against pest {} (Dmg: {})", this.bat.getId(), this.targetPest.getType().getDescription().getString(), damage);
                 }
-                this.targetPest.hurt(this.bat.damageSources().mobAttack(this.bat), damage);
+                if (this.bat.level() instanceof ServerLevel serverLevel) {
+                    this.targetPest.hurtServer(serverLevel, this.bat.damageSources().mobAttack(this.bat), damage);
+                }
                 this.bat.playSound(net.minecraft.sounds.SoundEvents.BAT_AMBIENT, 1.0f, 0.5f); 
                 this.targetPest = null;
             } else {
