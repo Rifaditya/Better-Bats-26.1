@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.42-26.1.2] - 2026-12-11
+
+### Fixed
+- **Client Sidedness Isolation (`BL-BB-012`)**: Annotated `YaclScreenHelper`, `ModMenuIntegration`, and `BetterBatsFabricClient` with `@Environment(EnvType.CLIENT)` to eliminate dedicated server classloading leaks.
+- **Knot Security & Startup Safety**: Purged obsolete `ModVersionGuard` and stale `BatFollowLeaderGoal.class` build artifacts.
+- **Mixin RefMap Packaging**: Bundled static `better-bats-refmap.json` in `src/main/resources` for Fabric Loom `1.15-SNAPSHOT` compatibility.
+- **Local Archive Routing**: Fixed `localArchiveDir` in `build.gradle` to copy release JARs into `Better Bats/Archive Jar of all versions/MC 26.1`.
+
+### Added
+- **Pillar 5 Sidedness Contract**: Added `BetterBatsSidednessContractTest` covering `@Environment(EnvType.CLIENT)` isolation, common source/bytecode safety, headerless sources, and Mixin RefMap presence.
+
 ## [1.1.39-26.1.2] - 2026-08-24
 
 ### Added

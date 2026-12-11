@@ -5,6 +5,7 @@ Open this file in your editor and change `[ ]` to `[x]` when you publish a versi
 
 ## 🚀 Published & Backlog Queue
 
+- [ ] **`1.1.42-26.1.2`** (2026-12-11) - Annotate client classes (`@Environment(EnvType.CLIENT)`), purge dead `ModVersionGuard`, bundle static `better-bats-refmap.json`, align local archive path to `MC 26.1`, and add `BetterBatsSidednessContractTest` (`BL-BB-012`).
 - [x] **`1.1.0+build.1`** (2026-04-20) - - **Custom GameRule Category**: Added a dedicated `Better Bats` category in the world settings menu for better organization. - - **Dynamic Config**: Implemented real-time, server-side configuration via GameRules:
 - [x] **`1.1.1+build.1`** (SUPERSEDED) (2026-05-12) - - **Standard Core Migration**: Fully refactored GameRule management to use `DynamicGameRuleManager` from DasikLibrary 1.7.0. - - **Boids Murmuration**: Implemented `BatFollowLeaderGoal` with dynamic `Alignment`, `Cohesion`, and `Separation` weights tunable at runtime via GameRules.
 - [x] **`1.1.1+build.2`** (2026-05-12) - - **Diurnal Roosting (The Sleep)**: Bats now actively seek dark spots (Sky Light 0) during the day to roost. - - **Light Avoidance**: Bats will no longer be attracted to artificial light sources during the day.
